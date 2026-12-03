@@ -31,3 +31,11 @@ details.sum th { white-space: nowrap; font-weight: 700; }
 details.sum code { word-break: break-all; font-size: 12px; }
 a.play.beta { background: #2f7a4a; box-shadow: 0 3px 0 #1f5232; font-size: 16px; }
 a.play.video { background: #c4302b; box-shadow: 0 3px 0 #8e211d; font-size: 16px; }
+
+.shots { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 18px 0 6px; }
+.shots figure { margin: 0; }
+.shots img { width: 100%; height: auto; display: block; border-radius: 10px; box-shadow: 0 0 0 1px var(--line); }
+.shots figcaption { font-size: 13px; color: var(--muted, #666); margin-top: 4px; line-height: 1.4; }
+@media (max-width: 520px) { .shots { grid-template-columns: 1fr; } }
+.faq dt { font-weight: 700; margin-top: 12px; }
+.faq dd { margin: 4px 0 0 0; }
