@@ -457,6 +457,8 @@
     const W = R13.web, self = this;
     document.documentElement.classList.add('web');
     $('ver-line').innerHTML = '山形ドライブ R13 ver 1.0.7　ブラウザ版・非公式<br>広告／課金なし';
+    // ブラウザ版は紹介ページと同じアクセス解析（Cloudflare Web Analytics）を読み込むので、「通信しない」の表記を直す
+    document.querySelectorAll('.hint').forEach(function (p) { if (p.innerHTML.indexOf('（ゲームは通信しません）') >= 0) p.innerHTML = p.innerHTML.replace('（ゲームは通信しません）', '（ゲームの進行に通信は使いません）'); });
     W.tilt.onChange = function () { self._applySteerMode(); if (self.screen === 'settings') self._renderSettings(); };
     // iPhone の Safari で開いているとき：ホーム画面への追加を案内
     let hide = false; try { hide = localStorage.getItem('r13.a2hs') === '1'; } catch (e) { }
