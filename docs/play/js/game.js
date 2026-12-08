@@ -457,6 +457,15 @@
     const W = R13.web, self = this;
     document.documentElement.classList.add('web');
     $('ver-line').innerHTML = '<a class="ver-about" href="../">ℹ このゲームについて（紹介ページ）</a><br>山形ドライブ R13 ver 1.0.7　ブラウザ版・非公式<br>広告／課金なし';
+    // 縦持ちで開いたとき：いきなり「横向きに」だけ出すと初見では分かりにくいので、何のゲームかと紹介ページへの道を添える
+    $('rotate-hint').innerHTML = '<div class="rh-web">' +
+      '<div class="rh-logo"><span class="rh-shield"><small>国道</small>13</span><span class="rh-title">山形ドライブ <em>R13</em></span></div>' +
+      '<p class="rh-lead">国道13号を米沢から金山まで、沿線13市町村をめぐる無料の3Dドライブゲームです。</p>' +
+      '<div class="rh-turn"><div class="rh-icon">📱↻</div><b>端末を横向きにすると始まります</b>' +
+      '<small>スマホを横に持ち、傾けてハンドル操作します。iPhone で向きが変わらないときは、コントロールセンターで「画面縦向きのロック」を解除してください。</small></div>' +
+      '<div class="rh-links"><a class="rh-btn" href="../">ℹ ゲームの紹介・遊び方を見る</a>' +
+      '<a class="rh-btn ghost" href="https://www.youtube.com/watch?v=wvXuZ5CzHQI" target="_blank" rel="noopener">▶ 紹介動画（約1分）</a></div>' +
+      '<p class="rh-note">無料・広告／課金なし　非公式・個人制作</p></div>';
     // ブラウザ版は紹介ページと同じアクセス解析（Cloudflare Web Analytics）を読み込むので、「通信しない」の表記を直す
     document.querySelectorAll('.hint').forEach(function (p) { if (p.innerHTML.indexOf('（ゲームは通信しません）') >= 0) p.innerHTML = p.innerHTML.replace('（ゲームは通信しません）', '（ゲームの進行に通信は使いません）'); });
     W.tilt.onChange = function () { self._applySteerMode(); if (self.screen === 'settings') self._renderSettings(); };

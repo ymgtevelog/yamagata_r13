@@ -627,3 +627,20 @@ canvas#gl { height: 100dvh; }
 
 /* ブラウザ版：検索などから遊ぶページに直接来た人向けの、紹介ページへのリンク */
 .version .ver-about { display: inline-block; margin-bottom: 4px; padding: 3px 9px; border-radius: 999px; background: rgba(14,26,38,.62); color: #fff; font-size: 12px; font-weight: 700; text-decoration: none; box-shadow: inset 0 0 0 1px rgba(255,255,255,.35); }
+
+/* ブラウザ版：縦持ちで開いたときの案内（初めての人向けに、何のゲームかと紹介ページへのリンク） */
+.web #rotate-hint { overflow-y: auto; align-items: flex-start; background: rgba(20,30,44,.985); }
+#rotate-hint .rh-web { max-width: 420px; margin: auto; padding: 12px 0 24px; }
+#rotate-hint .rh-logo { display: flex; align-items: center; justify-content: center; gap: 10px; }
+#rotate-hint .rh-shield { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; width: 52px; height: 58px; background: #1f5fae; border: 3px solid #fff; border-radius: 6px 6px 26px 26px; font-weight: 900; font-size: 24px; line-height: 1; }
+#rotate-hint .rh-shield small { display: block; font-size: 10px; margin: 0 0 2px; opacity: 1; }
+#rotate-hint .rh-title { font-size: 28px; font-weight: 900; letter-spacing: .02em; }
+#rotate-hint .rh-title em { font-style: normal; color: #ffd24a; }
+#rotate-hint .rh-lead { margin: 14px 0 0; font-size: 15px; line-height: 1.6; }
+#rotate-hint .rh-turn { margin: 20px 0 0; padding: 16px 14px; border-radius: 14px; background: rgba(255,255,255,.08); box-shadow: inset 0 0 0 1px rgba(255,255,255,.18); }
+#rotate-hint .rh-turn b { font-size: 18px; white-space: nowrap; }
+#rotate-hint .rh-turn small { font-size: 12.5px; line-height: 1.6; }
+#rotate-hint .rh-links { display: flex; flex-direction: column; gap: 10px; margin-top: 18px; }
+#rotate-hint .rh-btn { display: block; padding: 13px 16px; border-radius: 12px; background: #c8463b; color: #fff; font-weight: 800; font-size: 16px; text-decoration: none; }
+#rotate-hint .rh-btn.ghost { background: transparent; box-shadow: inset 0 0 0 2px rgba(255,255,255,.55); }
+#rotate-hint .rh-note { margin: 14px 0 0; font-size: 12px; opacity: .7; }
