@@ -624,3 +624,6 @@ canvas#gl { height: 100dvh; }
 /* 1.0.5：遊び方の先頭に操作説明の動画へのリンク */
 .howto-card.howto-video { grid-column: 1 / -1; box-shadow: inset 0 0 0 2px #c0392b; }
 .howto-card.howto-video a.btn { text-decoration: none; display: inline-block; }
+
+/* ブラウザ版：検索などから遊ぶページに直接来た人向けの、紹介ページへのリンク */
+.version .ver-about { display: inline-block; margin-bottom: 4px; padding: 3px 9px; border-radius: 999px; background: rgba(14,26,38,.62); color: #fff; font-size: 12px; font-weight: 700; text-decoration: none; box-shadow: inset 0 0 0 1px rgba(255,255,255,.35); }

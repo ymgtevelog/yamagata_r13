@@ -456,7 +456,7 @@
     if (host || !R13.web) return;
     const W = R13.web, self = this;
     document.documentElement.classList.add('web');
-    $('ver-line').innerHTML = '山形ドライブ R13 ver 1.0.7　ブラウザ版・非公式<br>広告／課金なし';
+    $('ver-line').innerHTML = '<a class="ver-about" href="../">ℹ このゲームについて（紹介ページ）</a><br>山形ドライブ R13 ver 1.0.7　ブラウザ版・非公式<br>広告／課金なし';
     // ブラウザ版は紹介ページと同じアクセス解析（Cloudflare Web Analytics）を読み込むので、「通信しない」の表記を直す
     document.querySelectorAll('.hint').forEach(function (p) { if (p.innerHTML.indexOf('（ゲームは通信しません）') >= 0) p.innerHTML = p.innerHTML.replace('（ゲームは通信しません）', '（ゲームの進行に通信は使いません）'); });
     W.tilt.onChange = function () { self._applySteerMode(); if (self.screen === 'settings') self._renderSettings(); };
